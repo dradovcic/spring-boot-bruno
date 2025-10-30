@@ -1,0 +1,20 @@
+meta {
+  name: Search students by name
+  type: http
+  seq: 6
+}
+
+get {
+  url: http://localhost:8080/api/students/search?name=student 1
+  body: none
+  auth: inherit
+}
+
+params:query {
+  name: student 1
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}
