@@ -1,0 +1,23 @@
+meta {
+  name: Create new student
+  type: http
+  seq: 3
+}
+
+post {
+  url: http://localhost:8080/api/students
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+    "name": "Student 1",
+    "email": "student1@faks"
+  }
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

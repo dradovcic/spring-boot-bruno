@@ -1,0 +1,27 @@
+meta {
+  name: Update student by id
+  type: http
+  seq: 4
+}
+
+put {
+  url: http://localhost:8080/api/students/:id
+  body: json
+  auth: inherit
+}
+
+params:path {
+  id: 1
+}
+
+body:json {
+  {
+    "name": "Student 1 updated",
+    "email": "student1updated@faks"
+  }
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}
