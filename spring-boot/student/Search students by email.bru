@@ -1,0 +1,20 @@
+meta {
+  name: Search students by email
+  type: http
+  seq: 4
+}
+
+get {
+  url: http://localhost:8080/api/students/search?email=student1@faks
+  body: none
+  auth: inherit
+}
+
+params:query {
+  email: student1@faks
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}
