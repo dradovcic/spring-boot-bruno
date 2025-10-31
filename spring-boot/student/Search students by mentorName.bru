@@ -1,0 +1,20 @@
+meta {
+  name: Search students by mentorName
+  type: http
+  seq: 9
+}
+
+get {
+  url: http://localhost:8080/api/students/mentor?mentorName=mentor 1
+  body: none
+  auth: inherit
+}
+
+params:query {
+  mentorName: mentor 1
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}
