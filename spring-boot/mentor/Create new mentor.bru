@@ -1,0 +1,22 @@
+meta {
+  name: Create new mentor
+  type: http
+  seq: 3
+}
+
+post {
+  url: http://localhost:8080/api/mentors
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+    "name": "mentor 1"
+  }
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

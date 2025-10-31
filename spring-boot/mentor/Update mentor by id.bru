@@ -1,0 +1,26 @@
+meta {
+  name: Update mentor by id
+  type: http
+  seq: 4
+}
+
+put {
+  url: http://localhost:8080/api/mentors/:id
+  body: json
+  auth: inherit
+}
+
+params:path {
+  id: 1
+}
+
+body:json {
+  {
+    "name": "Updated mentor 1"
+  }
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}
